@@ -4,17 +4,18 @@
     "grade":"A",
     "score":70,
     "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":85.69,
-    "stop":71.49,
-    "target":114.09,
+    "as_of":"2026-12-04",
+    "entry":84.82,
+    "stop":70.32,
+    "target":113.83,
     "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":57.9,
+    "exit_by":"2026-12-11",
+    "rsi":56.6,
     "reasons":[
       "2 insiders bought $4,371,986 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -22,34 +23,57 @@
     "grade":"A",
     "score":70,
     "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":74.71,
-    "stop":59.83,
-    "target":104.47,
+    "as_of":"2026-12-04",
+    "entry":72.71,
+    "stop":58.14,
+    "target":101.85,
     "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":61.5,
+    "exit_by":"2026-12-11",
+    "rsi":58.8,
     "reasons":[
       "3 insiders bought $641,090 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
-    "ticker":"APC",
+    "ticker":"OBIO",
     "grade":"A",
-    "score":66,
+    "score":70,
     "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":15.9,
-    "stop":14.05,
-    "target":19.61,
+    "as_of":"2026-12-04",
+    "entry":8.89,
+    "stop":7.48,
+    "target":11.71,
     "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":65.9,
+    "exit_by":"2026-12-11",
+    "rsi":76.2,
     "reasons":[
-      "3 insiders bought $402,040 in the last 30 days",
-      "Breakout to a 20-day high on 1.6x volume"
+      "3 insiders bought $225,000 in the last 30 days",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Breakout to a 20-day high on 2.7x volume",
+      "Overbought, RSI 76: consider waiting for a dip",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"RELY",
+    "grade":"A",
+    "score":68,
+    "setup":"insider_cluster",
+    "as_of":"2026-12-04",
+    "entry":24.17,
+    "stop":21.24,
+    "target":30.04,
+    "hold_days":5,
+    "exit_by":"2026-12-11",
+    "rsi":58.9,
+    "reasons":[
+      "2 insiders bought $1,188,955 in the last 30 days",
+      "CEO\/CFO\/President among the buyers",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -57,34 +81,18 @@
     "grade":"A",
     "score":64,
     "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":17.87,
-    "stop":15.44,
-    "target":22.73,
+    "as_of":"2026-12-04",
+    "entry":18.52,
+    "stop":16.13,
+    "target":23.3,
     "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":60.3,
+    "exit_by":"2026-12-11",
+    "rsi":64.0,
     "reasons":[
       "2 insiders bought $155,677 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
-    ]
-  },
-  {
-    "ticker":"OBIO",
-    "grade":"A",
-    "score":60,
-    "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":7.91,
-    "stop":6.65,
-    "target":10.42,
-    "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":69.1,
-    "reasons":[
-      "3 insiders bought $225,000 in the last 30 days",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -92,35 +100,38 @@
     "grade":"A",
     "score":60,
     "setup":"insider_cluster",
-    "as_of":"2026-12-03",
-    "entry":32.42,
-    "stop":30.11,
-    "target":37.03,
+    "as_of":"2026-12-04",
+    "entry":31.71,
+    "stop":29.27,
+    "target":36.59,
     "hold_days":5,
-    "exit_by":"2026-12-10",
-    "rsi":46.0,
+    "exit_by":"2026-12-11",
+    "rsi":40.3,
     "reasons":[
       "2 insiders bought $199,429 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
-    "ticker":"LSCC",
+    "ticker":"MOBI",
     "grade":"A",
-    "score":58,
-    "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":143.97,
-    "stop":117.11,
-    "target":186.94,
-    "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":67.3,
+    "score":59,
+    "setup":"insider_cluster",
+    "as_of":"2026-12-04",
+    "entry":18.18,
+    "stop":15.08,
+    "target":24.39,
+    "hold_days":5,
+    "exit_by":"2026-12-11",
+    "rsi":82.3,
     "reasons":[
-      "Insider bought $1,003,689 (Tamer Ford)",
+      "2 insiders bought $182,841 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
-      "Breakout to a 20-day high on 4.3x volume"
+      "Breakout to a 20-day high on 3.8x volume",
+      "Overbought, RSI 82: consider waiting for a dip",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -128,35 +139,18 @@
     "grade":"A",
     "score":55,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":384.98,
-    "stop":340.14,
-    "target":456.73,
+    "as_of":"2026-12-04",
+    "entry":408.34,
+    "stop":361.55,
+    "target":483.2,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":55.7,
+    "exit_by":"2027-01-29",
+    "rsi":63.1,
     "reasons":[
       "Insider bought $24,786,075 (BIGLARI, SARDAR; BIGLARI CAPITAL CORP.; LION FUND, L.P.)",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
-    ]
-  },
-  {
-    "ticker":"RELY",
-    "grade":"A",
-    "score":53,
-    "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":23.31,
-    "stop":20.37,
-    "target":28.01,
-    "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":54.4,
-    "reasons":[
-      "Insider bought $1,089,000 (Gunningham Sebastian J)",
-      "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -164,17 +158,18 @@
     "grade":"A",
     "score":52,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":21.26,
-    "stop":18.17,
-    "target":26.2,
+    "as_of":"2026-12-04",
+    "entry":20.86,
+    "stop":17.77,
+    "target":25.81,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":63.1,
+    "exit_by":"2027-01-29",
+    "rsi":60.4,
     "reasons":[
       "Insider bought $546,269 (Wilson David J.)",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -182,17 +177,36 @@
     "grade":"A",
     "score":52,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":11.13,
-    "stop":9.47,
-    "target":13.79,
+    "as_of":"2026-12-04",
+    "entry":11.42,
+    "stop":9.81,
+    "target":14.0,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":57.1,
+    "exit_by":"2027-01-29",
+    "rsi":59.6,
     "reasons":[
       "Insider bought $502,000 (Spanos Mike)",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"SNDA",
+    "grade":"A",
+    "score":50,
+    "setup":"insider_buy",
+    "as_of":"2026-12-04",
+    "entry":37.45,
+    "stop":34.13,
+    "target":42.77,
+    "hold_days":40,
+    "exit_by":"2027-01-29",
+    "rsi":66.2,
+    "reasons":[
+      "Insider bought $5,049,550 (Simanovsky Michael; Conversant Capital LLC; Conversant Private GP LLC)",
+      "Breakout to a 20-day high on 1.6x volume",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -200,34 +214,18 @@
     "grade":"A",
     "score":50,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":111.48,
-    "stop":99.36,
-    "target":130.88,
+    "as_of":"2026-12-04",
+    "entry":109.69,
+    "stop":97.61,
+    "target":129.01,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":64.9,
+    "exit_by":"2027-01-29",
+    "rsi":62.1,
     "reasons":[
       "Insider bought $230,366 (IRICK JAIME A)",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
-    ]
-  },
-  {
-    "ticker":"WMB",
-    "grade":"A",
-    "score":49,
-    "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":73.83,
-    "stop":68.2,
-    "target":82.84,
-    "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":64.6,
-    "reasons":[
-      "Insider bought $1,625,150 (Turner Robb E)",
-      "Breakout to a 20-day high on 1.6x volume"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -235,51 +233,55 @@
     "grade":"A",
     "score":48,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":16.28,
-    "stop":15.04,
-    "target":18.26,
+    "as_of":"2026-12-04",
+    "entry":16.45,
+    "stop":15.23,
+    "target":18.4,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":57.2,
+    "exit_by":"2027-01-29",
+    "rsi":59.1,
     "reasons":[
       "Insider bought $103,088 (Svensen Lars-Christian)",
       "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
-    "ticker":"LINC",
+    "ticker":"NOMD",
     "grade":"A",
-    "score":46,
+    "score":48,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":24.61,
-    "stop":21.04,
-    "target":30.33,
+    "as_of":"2026-12-04",
+    "entry":12.02,
+    "stop":11.22,
+    "target":13.3,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":61.5,
+    "exit_by":"2027-01-29",
+    "rsi":57.6,
     "reasons":[
-      "Insider bought $318,750 (BURKE JAMES J JR)",
-      "Breakout to a 20-day high on 1.6x volume"
+      "Insider bought $100,161 (BALDEW RUBEN)",
+      "CEO\/CFO\/President among the buyers",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
-    "ticker":"KOD",
+    "ticker":"KYMR",
     "grade":"A",
     "score":45,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":121.11,
-    "stop":104.06,
-    "target":148.38,
+    "as_of":"2026-12-04",
+    "entry":172.34,
+    "stop":146.72,
+    "target":213.32,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":68.5,
+    "exit_by":"2027-01-29",
+    "rsi":69.5,
     "reasons":[
-      "Insider bought $24,340,836 (BAKER BROS. ADVISORS LP; 667, L.P.; Baker Bros. Advisors (GP) LLC; Baker Brothers Life Sciences LP; BAKER FELIX; BAKER JULIAN)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Insider bought $624,999,973 (BAKER BROS. ADVISORS LP; 667, L.P.; Baker Bros. Advisors (GP) LLC; Baker Brothers Life Sciences LP; BAKER FELIX; BAKER JULIAN; BBA 860W S Fund, L.P.; BBA 860W G Fund, L.P.)",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -287,16 +289,53 @@
     "grade":"A",
     "score":45,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":33.11,
-    "stop":31.04,
-    "target":36.41,
+    "as_of":"2026-12-04",
+    "entry":33.23,
+    "stop":31.23,
+    "target":36.44,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":59.3,
+    "exit_by":"2027-01-29",
+    "rsi":60.1,
     "reasons":[
       "Insider bought $14,994,200 (KINDER RICHARD D)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"KOD",
+    "grade":"A",
+    "score":45,
+    "setup":"insider_buy",
+    "as_of":"2026-12-04",
+    "entry":119.03,
+    "stop":102.39,
+    "target":145.66,
+    "hold_days":40,
+    "exit_by":"2027-01-29",
+    "rsi":65.4,
+    "reasons":[
+      "Insider bought $8,514,416 (BAKER BROS. ADVISORS LP; 667, L.P.; Baker Bros. Advisors (GP) LLC; Baker Brothers Life Sciences LP; BAKER FELIX; BAKER JULIAN)",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"LILA",
+    "grade":"A",
+    "score":45,
+    "setup":"insider_buy",
+    "as_of":"2026-12-04",
+    "entry":9.8,
+    "stop":8.78,
+    "target":11.44,
+    "hold_days":40,
+    "exit_by":"2027-01-29",
+    "rsi":57.2,
+    "reasons":[
+      "Insider bought $5,058,740 (DE ANGOITIA ALFONSO)",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -304,16 +343,17 @@
     "grade":"A",
     "score":44,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":18.67,
-    "stop":16.59,
-    "target":21.99,
+    "as_of":"2026-12-04",
+    "entry":18.49,
+    "stop":16.46,
+    "target":21.74,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":59.3,
+    "exit_by":"2027-01-29",
+    "rsi":57.4,
     "reasons":[
       "Insider bought $1,871,497 (Kennedy Joseph Jude)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -321,17 +361,36 @@
     "grade":"A",
     "score":44,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":312.3,
-    "stop":296.02,
-    "target":338.35,
+    "as_of":"2026-12-04",
+    "entry":313.33,
+    "stop":297.39,
+    "target":338.84,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":60.7,
+    "exit_by":"2027-01-29",
+    "rsi":61.6,
     "reasons":[
       "Insider bought $184,875 (MacLennan David)",
       "Bought outside their usual yearly pattern (opportunistic insider)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"ALG",
+    "grade":"A",
+    "score":44,
+    "setup":"insider_buy",
+    "as_of":"2026-12-04",
+    "entry":151.48,
+    "stop":137.47,
+    "target":173.89,
+    "hold_days":40,
+    "exit_by":"2027-01-29",
+    "rsi":61.1,
+    "reasons":[
+      "Insider bought $132,580 (Bauer Robert P)",
+      "Breakout to a 20-day high on 1.9x volume",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -339,34 +398,17 @@
     "grade":"A",
     "score":43,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":401.31,
-    "stop":365.31,
-    "target":458.91,
+    "as_of":"2026-12-04",
+    "entry":402.77,
+    "stop":367.22,
+    "target":459.64,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":60.2,
+    "exit_by":"2027-01-29",
+    "rsi":60.8,
     "reasons":[
       "Insider bought $1,000,000 (Cates G. Staley)",
-      "Uptrend: price above rising 50\/200-day averages"
-    ]
-  },
-  {
-    "ticker":"NOMD",
-    "grade":"A",
-    "score":43,
-    "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":11.69,
-    "stop":10.94,
-    "target":12.9,
-    "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":50.5,
-    "reasons":[
-      "Insider bought $100,161 (BALDEW RUBEN)",
-      "CEO\/CFO\/President among the buyers",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -374,16 +416,17 @@
     "grade":"A",
     "score":42,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":12.36,
-    "stop":11.0,
-    "target":14.54,
+    "as_of":"2026-12-04",
+    "entry":12.42,
+    "stop":11.09,
+    "target":14.55,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":56.3,
+    "exit_by":"2027-01-29",
+    "rsi":56.9,
     "reasons":[
       "Insider bought $566,585 (Simonelli Lorenzo)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -391,16 +434,17 @@
     "grade":"A",
     "score":42,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":232.93,
-    "stop":214.19,
-    "target":262.91,
+    "as_of":"2026-12-04",
+    "entry":231.1,
+    "stop":213.2,
+    "target":259.74,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":69.0,
+    "exit_by":"2027-01-29",
+    "rsi":67.1,
     "reasons":[
       "Insider bought $501,561 (Berryman Kevin C)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   },
   {
@@ -408,33 +452,17 @@
     "grade":"A",
     "score":41,
     "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":50.71,
-    "stop":47.67,
-    "target":55.58,
+    "as_of":"2026-12-04",
+    "entry":52.74,
+    "stop":49.52,
+    "target":57.9,
     "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":58.0,
+    "exit_by":"2027-01-29",
+    "rsi":66.4,
     "reasons":[
       "Insider bought $449,121 (DIMITRIEF ALEXANDER)",
-      "Uptrend: price above rising 50\/200-day averages"
-    ]
-  },
-  {
-    "ticker":"LILA",
-    "grade":"A",
-    "score":40,
-    "setup":"insider_buy",
-    "as_of":"2026-12-03",
-    "entry":9.54,
-    "stop":8.5,
-    "target":11.2,
-    "hold_days":40,
-    "exit_by":"2027-01-28",
-    "rsi":53.4,
-    "reasons":[
-      "Insider bought $5,058,740 (DE ANGOITIA ALFONSO)",
-      "Uptrend: price above rising 50\/200-day averages"
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   }
 ]
