@@ -12,7 +12,7 @@
     "exit_by":"2026-12-23",
     "rsi":65.0,
     "reasons":[
-      "2 insiders bought $2,287,368 in the last 30 days",
+      "2 insiders bought $3,255,177 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
       "Uptrend: price above rising 50\/200-day averages",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
@@ -87,7 +87,7 @@
     "exit_by":"2027-02-10",
     "rsi":53.6,
     "reasons":[
-      "Insider bought $22,044,670 (BIGLARI, SARDAR; BIGLARI CAPITAL CORP.; LION FUND, L.P.)",
+      "Insider bought $21,746,179 (BIGLARI, SARDAR; BIGLARI CAPITAL CORP.; LION FUND, L.P.)",
       "CEO\/CFO\/President among the buyers",
       "Uptrend: price above rising 50\/200-day averages",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
@@ -144,7 +144,7 @@
     "exit_by":"2027-02-10",
     "rsi":56.4,
     "reasons":[
-      "Insider bought $2,935,356 (Frangou Angeliki)",
+      "Insider bought $4,092,554 (Frangou Angeliki)",
       "Uptrend: price above rising 50\/200-day averages",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
@@ -216,7 +216,7 @@
     "exit_by":"2027-02-10",
     "rsi":52.2,
     "reasons":[
-      "Insider bought $264,800 (HAWKINS JAMES B)",
+      "Insider bought $290,200 (HAWKINS JAMES B)",
       "Uptrend: price above rising 50\/200-day averages",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
@@ -253,6 +253,24 @@
     "rsi":48.9,
     "reasons":[
       "Insider bought $477,424 (BIENAIME JEAN JACQUES)",
+      "Uptrend: price above rising 50\/200-day averages",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"INFU",
+    "grade":"A",
+    "score":35,
+    "setup":"insider_buy",
+    "as_of":"2026-12-16",
+    "entry":14.36,
+    "stop":13.03,
+    "target":16.49,
+    "hold_days":40,
+    "exit_by":"2027-02-10",
+    "rsi":47.9,
+    "reasons":[
+      "Insider bought $210,482 (HUSS BEVERLY A)",
       "Uptrend: price above rising 50\/200-day averages",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
@@ -324,7 +342,7 @@
     "exit_by":"2026-12-23",
     "rsi":53.8,
     "reasons":[
-      "3 insiders bought $15,591,820 in the last 30 days",
+      "3 insiders bought $11,930,412 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
@@ -342,7 +360,7 @@
     "exit_by":"2026-12-23",
     "rsi":26.1,
     "reasons":[
-      "5 insiders bought $1,693,880 in the last 30 days",
+      "5 insiders bought $1,756,905 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
       "Bought outside their usual yearly pattern (opportunistic insider)",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
@@ -403,24 +421,6 @@
     ]
   },
   {
-    "ticker":"NPCE",
-    "grade":"B",
-    "score":55,
-    "setup":"insider_cluster",
-    "as_of":"2026-12-16",
-    "entry":9.33,
-    "stop":7.81,
-    "target":12.37,
-    "hold_days":5,
-    "exit_by":"2026-12-23",
-    "rsi":45.7,
-    "reasons":[
-      "4 insiders bought $399,332 in the last 30 days",
-      "CEO\/CFO\/President among the buyers",
-      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
-    ]
-  },
-  {
     "ticker":"FIVN",
     "grade":"B",
     "score":54,
@@ -451,7 +451,7 @@
     "exit_by":"2027-02-10",
     "rsi":38.3,
     "reasons":[
-      "Insider bought $1,331,269 (TSAKOS NIKOLAOS)",
+      "Insider bought $1,757,077 (TSAKOS NIKOLAOS)",
       "CEO\/CFO\/President among the buyers",
       "Pullback in uptrend, RSI 38",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
