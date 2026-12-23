@@ -5503,15 +5503,15 @@ filed,accession,ticker,issuer,owner,title,is_director,is_officer,is_ten_pct,trad
 2026-12-21,0001339396-26-000104,GLP,GLOBAL PARTNERS LP,Global GP LLC,,False,False,False,2026-12-21,2156.0,43.43,93635.08
 2026-12-21,0000902664-26-004924,XBP,"XBP Global Holdings, Inc.","Gates Capital Management, Inc.; Gates Capital Management, L.P.; Gates Capital Management GP, LLC; Gates Jeffrey L",,False,False,True,2026-12-17,154869.0,2.8499,441361.16
 2026-12-21,0000902664-26-004924,XBP,"XBP Global Holdings, Inc.","Gates Capital Management, Inc.; Gates Capital Management, L.P.; Gates Capital Management GP, LLC; Gates Jeffrey L",,False,False,True,2026-12-21,350000.0,2.8993,1014755.0
-2026-12-21,0001213900-26-131315,N/A,Hamilton Lane Private Infrastructure Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-04-01,21840.578,13.74,300089.54
-2026-12-21,0001213900-26-131316,N/A,Hamilton Lane Private Secondary Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-04-01,153530.825,13.03,2000506.65
-2026-12-21,0001213900-26-131319,N/A,Hamilton Lane Venture Capital & Growth Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-06-02,31262.212,12.8,400156.31
+2026-12-21,0001213900-26-131315,,Hamilton Lane Private Infrastructure Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-04-01,21840.578,13.74,300089.54
+2026-12-21,0001213900-26-131316,,Hamilton Lane Private Secondary Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-04-01,153530.825,13.03,2000506.65
+2026-12-21,0001213900-26-131319,,Hamilton Lane Venture Capital & Growth Fund,Gildea Brian Charles,Co-President/Co-PEO,True,True,False,2025-06-02,31262.212,12.8,400156.31
 2026-12-21,0001628280-26-080714,SATL,Satellogic Inc.,Greer Dustin Yoshio,CFO,False,True,False,2026-12-17,20000.0,2.1798,43596.0
 2026-12-21,0001193125-26-503752,MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,HO LAWRENCE YAU LUNG,,True,False,False,2026-12-17,4016.0,0.2675,1074.28
 2026-12-21,0001193125-26-503752,MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,HO LAWRENCE YAU LUNG,,True,False,False,2026-12-18,4332.0,0.2721,1178.74
-2026-12-21,0001213900-26-131321,N/A,Hamilton Lane Credit Income Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2026-04-08,19960.08,10.02,200000.0
-2026-12-21,0001213900-26-131314,N/A,Hamilton Lane Private Assets Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2024-04-01,50601.206,15.81,800005.07
-2026-12-21,0001213900-26-131317,N/A,Hamilton Lane Private Secondary Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2025-08-01,34005.74,14.7,499884.38
+2026-12-21,0001213900-26-131321,,Hamilton Lane Credit Income Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2026-04-08,19960.08,10.02,200000.0
+2026-12-21,0001213900-26-131314,,Hamilton Lane Private Assets Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2024-04-01,50601.206,15.81,800005.07
+2026-12-21,0001213900-26-131317,,Hamilton Lane Private Secondary Fund,Schardt Andrew,Co-President/Co-PEO,True,True,False,2025-08-01,34005.74,14.7,499884.38
 2026-12-21,0001819810-26-000149,RDW,Redwire Corp,Heston Gregory L,,True,False,False,2026-12-17,4000.0,5.965,23860.0
 2026-12-21,0001213900-26-131363,LARS,Laris Growth Acquisition Corp.,Ho Yoon (Andrew) Onn,CEO and Chairman,True,True,True,2026-12-21,447500.0,0.0,0.0
 2026-12-21,0001104659-26-139650,KNOP,KNOT Offshore Partners LP,Seglem Trygve,,True,False,False,2026-12-21,4036424.0,12.5,50455300.0
