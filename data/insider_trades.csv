@@ -5669,7 +5669,7 @@ filed,accession,ticker,issuer,owner,title,is_director,is_officer,is_ten_pct,trad
 2026-12-23,0001213900-26-132290,BRNX,BRENX LTD.,Brenmiller Doron,Chief Business Officer,True,True,False,2026-12-23,3554.0,0.82,2914.28
 2026-12-23,0001213900-26-132291,BRNX,BRENX LTD.,Brenmiller Nir,Chief Executive Officer,True,True,False,2026-12-23,1876.0,0.81,1519.56
 2026-12-23,0001213900-26-132293,BRNX,BRENX LTD.,Zimmerman Ofir,Chief Financial Officer,False,True,False,2026-12-23,2000.0,0.8346,1669.2
-2026-12-23,0001193125-26-507945,N/A,BROOKFIELD REAL ESTATE INCOME TRUST INC.,Brookfield Corp Ltd.; Brookfield REIT Adviser LLC,,False,False,True,2026-11-01,3590936.0,10.5563,37906997.7
+2026-12-23,0001193125-26-507945,,BROOKFIELD REAL ESTATE INCOME TRUST INC.,Brookfield Corp Ltd.; Brookfield REIT Adviser LLC,,False,False,True,2026-11-01,3590936.0,10.5563,37906997.7
 2026-12-23,0001654954-26-010815,CMTV,COMMUNITY BANCORP /VT,Baker Bruce D,,True,False,False,2026-12-23-05:00,100.0,46.85,4685.0
 2026-12-23,0001654954-26-010815,CMTV,COMMUNITY BANCORP /VT,Baker Bruce D,,True,False,False,2026-12-23-05:00,130.0,47.0,6110.0
 2026-12-23,0001213900-26-132515,NONE,Blackstone Private Real Estate Credit & Income Fund,Blackstone Holdings IV L.P.; Blackstone Holdings IV GP L.P.; Blackstone Holdings IV GP Management (Delaware) L.P.; Blackstone Holdings IV GP Management L.L.C.; Blackstone Holdings I L.P.; Blackstone Holdings I/II GP L.L.C.; Blackstone Inc.; Blackstone Group Management L.L.C.; SCHWARZMAN STEPHEN A,,False,False,True,2026-12-22,95529.232,26.17,2500000.0
@@ -5711,7 +5711,7 @@ filed,accession,ticker,issuer,owner,title,is_director,is_officer,is_ten_pct,trad
 2026-12-23,0000950103-26-019781,GECC,Great Elm Capital Corp.,"Great Elm Group, Inc.",,False,False,True,2026-12-22,2350766.0,0.0,0.0
 2026-12-23,0001493152-26-057972,GLSI,"Greenwich LifeSciences, Inc.",Hallock Kenneth,CEO and CFO,True,True,True,2026-12-21,62305.0,16.05,999995.25
 2026-12-23,0001651747-26-000003,PML,PIMCO MUNICIPAL INCOME FUND II,HAMMER DAVID S,,False,False,False,2026-12-21,50000.0,6.425,321250.0
-2026-12-23,0000945621-26-001630,N/A,HB Wealth Credit Opportunities Fund,Mento Daniel John,,False,False,False,2026-12-21,2500.0,10.0,25000.0
+2026-12-23,0000945621-26-001630,,HB Wealth Credit Opportunities Fund,Mento Daniel John,,False,False,False,2026-12-21,2500.0,10.0,25000.0
 2026-12-23,0001193125-26-508582,NONE,Sixth Street Lending Partners,HIGGINBOTHAM RICHARD A,,True,False,False,2026-12-22,1759.0,28.79,50641.61
 2026-12-23,0001046179-26-000882,TSM,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,Hsu Kuo-Chin,VP,False,True,False,2026-12-21,300.0,359.0,107700.0
 2026-12-23,0001213900-26-132562,PMPEX,Primark Meketa Private Equity Investments Fund,Kearns Sean,,True,False,False,2023-08-31,2841.645,11.44,32508.42
