@@ -1,45 +1,4 @@
 ticker,owner,trade_date
-,Allen Brad,2026-06-01
-,BROWN TODD M,2023-10-01
-,Baker Robert Nathan,2024-02-01
-,Buffington Mark,2026-04-17
-,CALAMOS JOHN P SR,2023-06-07
-,CALAMOS JOHN P SR,2024-07-10
-,CALAMOS JOHN P SR,2025-06-05
-,CALAMOS JOHN P SR,2025-10-02
-,CALAMOS JOHN P SR,2025-10-30
-,Cundick Bruce,2026-04-01
-,Davis Robert John,2024-01-01
-,Dennis Richard Scott,2024-01-01
-,Earl John,2026-04-01
-,Earl John,2026-06-01
-,FORSYTHE GERALD R,2023-10-01
-,FORSYTHE GERALD R,2024-02-01
-,Frank Alan L,2024-02-13
-,Galbraith Timothy S,2024-01-31
-,Grover Shamit,2024-02-13
-,Hart Terry A,2023-09-30
-,KAMERICK EILEEN A,2023-12-19
-,Kless Aaron,2024-02-13
-,Kyriazis Jerry,2026-05-20
-,Lutnick Brandon,2026-01-02
-,MILLER DAVID N,2026-05-28
-,Mattson Michelle Ann,2026-05-01
-,Nagpal Ankur,2026-03-26
-,Nagpal Ankur,2026-04-01
-,Nagpal Ankur,2026-04-21
-,Nagpal Ankur,2026-04-29
-,Nagpal Ankur,2026-04-30
-,Nagpal Ankur,2026-05-07
-,Nagpal Ankur,2026-06-03
-,Nielson Brandon R.,2026-06-01
-,Otting Joseph M,2024-02-13
-,Peichel William J,2023-09-22
-,Rose Charlie,2026-04-01
-,Schnurman Josh,2026-04-21
-,Selassie Sengal,2023-11-07
-,Selassie Sengal,2024-01-02
-,Simmons John W,2026-04-02
 (CALX),Weening Michael,2023-08-14
 (NUGN,Henriksen Michael Gregory Max,2025-10-22
 (SIRI),Witz Jennifer C,2023-08-28
@@ -3385,7 +3344,6 @@ AZZ,Mackey Tara D,2024-06-30
 AZZ,Moseley Tiffany,2024-06-30
 AZZ,Russell Kurt L.,2024-06-30
 B,ACKER MARIAN,2023-11-03
-B,Barnes Elijah Kent,2022-11-07
 B,Barnes Elijah Kent,2023-11-01
 B,HOOK THOMAS J,2023-10-31
 B,HOOK THOMAS J,2023-11-01
@@ -4013,7 +3971,6 @@ BFST,Day Rick D.,2025-03-05
 BFST,Day Rick D.,2025-10-28
 BFST,Day Rick D.,2026-01-27
 BFST,Day Rick D.,2026-07-28
-BFST,Ducrest John P.,2022-11-30
 BFST,Ducrest John P.,2023-02-28
 BFST,Ducrest John P.,2023-05-31
 BFST,Ducrest John P.,2023-08-31
@@ -6807,7 +6764,6 @@ CECO,WALLMAN RICHARD F,2026-06-01
 CEE,Koepp Bernhard,2023-01-05
 CEE,Koepp Bernhard,2024-01-05
 CEG,CRANDALL ROGER W,2026-08-11
-CEG,DE BALMANN YVES C,2022-11-09
 CELFX,Garcia Dominic Jerome,2024-11-20
 CELFX,Nesbitt Stephen Lane,2023-10-26
 CELFX,Nesbitt Stephen Lane,2023-10-31
@@ -7124,7 +7080,6 @@ CIA,MORGAN JAMES KEITH,2023-08-08
 CIA,MORGAN JAMES KEITH,2023-08-09
 CIA,MORGAN JAMES KEITH,2024-03-22
 CIA,MORGAN JAMES KEITH,2024-03-26
-CIA,Shields Gerald,2022-11-10
 CIA,Shields Gerald,2024-03-21
 CIA,Stenberg Jon,2024-07-09
 CIA,Stenberg Jon,2024-08-08
@@ -10032,7 +9987,6 @@ CWBC,LOKEY JAMES W,2025-05-16
 CWBC,LOKEY JAMES W,2025-08-15
 CWBC,LOKEY JAMES W,2026-01-28
 CWBC,LOKEY JAMES W,2026-08-21
-CWBC,MARTIN JEFFREY MICHAEL,2022-11-18
 CWBC,MARTIN JEFFREY MICHAEL,2023-02-24
 CWBC,MARTIN JEFFREY MICHAEL,2023-05-19
 CWBC,MARTIN JEFFREY MICHAEL,2023-08-18
@@ -10601,7 +10555,6 @@ DFH,Sturm Len,2026-09-03
 DFIN,BINZ JOSEPH LEO,2026-09-01
 DFIN,BINZ JOSEPH LEO,2026-09-02
 DFIN,GREENFIELD GARY G,2025-02-21
-DFLI,Edmonds Karina,2022-10-25
 DFLI,Edmonds Karina,2023-02-23
 DG,BRYANT WARREN F,2023-12-15
 DG,BRYANT WARREN F,2024-09-05
@@ -14043,7 +13996,6 @@ FRZA,Dickerson Michael Patrick,2024-09-23
 FRZA,Dickerson Michael Patrick,2024-09-24
 FRZA,Ross Neil,2024-09-30
 FRZA,Schuyler Kevin,2024-09-17
-FRZA,VISCONTI JOSEPH C,2022-12-08
 FRZA,VISCONTI JOSEPH C,2023-08-16
 FRZA,VISCONTI JOSEPH C,2023-08-17
 FRZA,VISCONTI JOSEPH C,2024-09-13
@@ -17533,7 +17485,6 @@ IAUX,Young Richard Scott,2025-02-28
 IAUX,Young Richard Scott,2026-03-25
 IAUX,Young Richard Scott,2026-08-18
 IBATF,WARNOCK JACOB AARON; EV Metals 7 LLC; EV Metals VI LLC; EV Metals 9 LLC,2026-04-29
-IBCP,Archer Dennis W. Jr,2022-11-28
 IBCP,Archer Dennis W. Jr,2023-03-13
 IBCP,Archer Dennis W. Jr,2023-03-15
 IBCP,Archer Dennis W. Jr,2023-05-04
@@ -18539,7 +18490,6 @@ ISTR,D'Angelo John J,2023-10-31
 ISTR,D'Angelo John J,2023-11-08
 ISTR,D'Angelo John J,2023-11-14
 ISTR,Ginn Scott G,2024-11-22
-ISTR,Jordan Robert Chris,2022-10-31
 ISTR,Jordan Robert Chris,2023-01-31
 ISTR,Jordan Robert Chris,2026-03-12
 ISTR,Jordan Robert Chris,2026-04-23
@@ -18686,7 +18636,6 @@ JAZZ,Johnson Philip L,2024-03-01
 JAZZ,Mulligan Seamus,2025-05-09
 JAZZ,Mulligan Seamus,2025-05-12
 JBGS,Stewart Robert Alexander,2024-03-01
-JBHT,Frazier Spencer,2022-11-18
 JBHT,Frazier Spencer,2023-01-25
 JBHT,Frazier Spencer,2023-02-24
 JBHT,Frazier Spencer,2023-05-26
@@ -20826,7 +20775,6 @@ LXU,Ackerman Jonathan Z.,2026-08-12
 LXU,Ackerman Jonathan Z.,2026-09-15
 LXU,CHANDLER JOHN D,2025-05-05
 LYB,Buchanan Robin W.T.,2024-12-13
-LYB,CHASE ANTHONY R,2022-12-06
 LYB,Foley Kimberly A,2025-11-12
 LYB,Hanley Michael Sean,2025-03-12
 LYB,Hanley Michael Sean,2025-05-05
@@ -21127,11 +21075,6 @@ MCB,Wolf George J Jr,2024-06-10
 MCBS,Shim Sam Sang-Koo,2024-04-26
 MCBS,Shim Sam Sang-Koo,2024-04-29
 MCBS,Shim Sam Sang-Koo,2024-06-05
-MCD,Daniel Kareem,2022-11-03
-MCD,Daniel Kareem,2022-11-04
-MCD,Daniel Kareem,2022-11-07
-MCD,Daniel Kareem,2022-11-08
-MCD,Daniel Kareem,2022-11-09
 MCD,Engelbert Catherine M.,2023-04-03
 MCFT,LEEMPUTTE PETER G,2026-09-18
 MCFT,Lambert Roch,2026-09-15
@@ -21515,8 +21458,6 @@ MFIC,PEARLMAN EMANUEL R,2025-03-11
 MFIC,Widra Howard,2025-03-11
 MFIN,Cutrone Anthony N.,2024-09-06
 MFIN,Cutrone Anthony N.,2024-09-10
-MFON,AKIN THOMAS B,2022-11-11
-MFON,AKIN THOMAS B,2022-11-30
 MFON,AKIN THOMAS B,2022-12-31
 MFON,AKIN THOMAS B,2023-03-31
 MFON,AKIN THOMAS B,2023-05-08
@@ -21838,7 +21779,6 @@ MLCI,Satoren Brandon,2026-08-17
 MLCI,Satoren Brandon,2026-08-18
 MLCI,Satoren Brandon,2026-08-20
 MLCI,Satoren Brandon,2026-09-02
-MLI,Herzog Charles P Jr,2022-12-15
 MLKN,KRO LISA A,2023-07-17
 MLKN,Smith Michael R,2023-07-18
 MLKN,Smith Mike C.,2023-07-18
@@ -22364,7 +22304,6 @@ MOND,Gundumogula Prasad,2023-08-21
 MOND,Gundumogula Prasad,2023-08-22
 MOND,Gundumogula Prasad,2023-08-23
 MONIX,Knipper Thomas,2024-06-17
-MONIX,Meli Ali,2022-12-02
 MONIX,Meli Ali,2023-12-07
 MONIX,Meli Ali,2024-09-27
 MONIX,Meli Ali,2025-09-29
@@ -25004,12 +24943,6 @@ NONE,Zeitvogel Kimberly,2024-06-03
 NONE,Zhao Jason,2025-11-01
 NONE,Zilbergleyt Irina,2025-11-28
 NONE,de Silva Harin Ananda,2026-05-28
-NORD,Rouf Henrik,2022-10-26
-NORD,Rouf Henrik,2022-11-08
-NORD,Rouf Henrik,2022-11-22
-NORD,Rouf Henrik,2022-11-25
-NORD,Rouf Henrik,2022-11-28
-NORD,Rouf Henrik,2022-11-29
 NORD,Rouf Henrik,2023-02-22
 NOTE,McChrystal Stanley A,2023-08-11
 NOTE,Nilsson Keith,2023-12-15
@@ -26823,7 +26756,6 @@ PAMT,MOROUN MATTHEW T,2025-09-11
 PAMT,MOROUN MATTHEW T,2026-09-03
 PANL,FILANOWSKI MARK L,2025-05-21
 PANW,Arora Nikesh,2026-03-27
-PANW,Bawa Aparna,2022-12-12
 PANW,Bawa Aparna,2023-01-19
 PANW,Bawa Aparna,2023-03-23
 PANW,Bawa Aparna,2023-09-22
@@ -26926,7 +26858,6 @@ PAYS,HENRY DANIEL R,2025-06-16
 PAYS,Mina Bruce A,2024-05-14
 PAYX,BONADIO TOM,2026-02-04
 PAYX,DOODY JOSEPH,2026-02-04
-PAYX,FLASCHEN DAVID J S,2022-11-23
 PAYX,FLASCHEN DAVID J S,2023-02-23
 PAYX,FLASCHEN DAVID J S,2023-05-25
 PAYX,FLASCHEN DAVID J S,2023-08-24
@@ -28956,7 +28887,6 @@ RBKB,Tumolo Louis Jr.,2023-11-30
 RBKB,Tumolo Louis Jr.,2023-12-01
 RBKB,Vitale Michael,2026-07-22
 RBKB,Vitale Michael,2026-08-06
-RBLX,Bronstein Manuel,2022-12-22
 RBLX,Bronstein Manuel,2023-03-29
 RBLX,Bronstein Manuel,2023-06-01
 RBLX,Bronstein Manuel,2023-08-18
@@ -33065,7 +32995,6 @@ SRBK,Taylor William P,2025-03-12
 SRBK,Taylor William P,2025-05-29
 SRBK,Taylor William P,2025-12-02
 SRBK,Viotto Neil C,2026-03-03
-SRCE,BIRMINGHAM MELODY,2022-11-10
 SRCE,BIRMINGHAM MELODY,2023-02-16
 SRCE,BIRMINGHAM MELODY,2023-05-12
 SRCE,BIRMINGHAM MELODY,2023-08-11
@@ -33906,7 +33835,6 @@ SYBT,Donovan Allison,2023-12-15
 SYBT,Hardy David L.,2025-11-06
 SYBT,LECHLEITER RICHARD A,2024-08-15
 SYBT,WOODS MICHAEL W,2025-09-29
-SYK,BRAINERD MARY K,2022-11-22
 SYNA,Rizvi Ken,2025-02-10
 SYPR,Convis Gary L,2024-05-28
 SYPR,Convis Gary L,2024-05-29
@@ -34274,7 +34202,6 @@ TDG,HENNESSY SEAN P,2024-01-22
 TDG,Lisman Michael,2025-11-14
 TDG,Lisman Michael,2026-02-06
 TDG,SMALL ROBERT J,2026-02-25
-TDG,Santana Michele,2022-12-23
 TDG,Santana Michele,2023-01-24
 TDG,Santana Michele,2023-03-24
 TDG,Santana Michele,2023-07-10
@@ -34555,7 +34482,6 @@ THFF,Blade Mark Jason Sr,2024-05-06
 THFF,Blade Mark Jason Sr,2024-11-04
 THFF,Blade Mark Jason Sr,2025-04-30
 THFF,Brighton William Curtis,2025-03-12
-THFF,CARTY MICHAEL A,2022-11-17
 THFF,CARTY MICHAEL A,2023-02-17
 THFF,CARTY MICHAEL A,2023-05-01
 THFF,DINKEL THOMAS T,2023-05-31
@@ -36559,8 +36485,6 @@ USAU,NORMAN LUKE ANTHONY,2024-04-15
 USAU,NORMAN LUKE ANTHONY,2026-04-08
 USB,Gillani Aleem,2024-07-18
 USB,Gillani Aleem,2025-04-21
-USB,Kelligrew James B,2022-11-09
-USB,Kelligrew James B,2022-12-21
 USB,Kelligrew James B,2023-01-13
 USB,Kelligrew James B,2023-01-17
 USB,Kelligrew James B,2023-01-19
@@ -36568,7 +36492,6 @@ USB,Kelligrew James B,2023-03-17
 USB,Kelligrew James B,2023-05-16
 USB,Kelligrew James B,2023-06-01
 USB,Kelligrew James B,2023-07-06
-USCB,ABADIN RAMON,2022-11-29
 USCB,ABADIN RAMON,2023-03-15
 USCB,ABADIN RAMON,2023-09-14
 USCB,Anderson Robert B.,2023-12-14
@@ -36670,7 +36593,6 @@ USIO,HOCH LOUIS A,2024-08-21
 USIO,HOCH LOUIS A,2024-08-23
 USLM,Duhe Sandra C,2023-06-16
 USLM,Duhe Sandra C,2023-09-15
-USLM,Stone Timothy Wade,2022-12-16
 USLM,Stone Timothy Wade,2023-03-17
 USLM,Stone Timothy Wade,2023-06-16
 USLM,Stone Timothy Wade,2023-09-15
@@ -37353,7 +37275,6 @@ VNRX,Reynolds Cameron John,2025-11-17
 VNRX,Rootsaert Rodney Gerard,2023-12-13
 VNRX,STILL TIMOTHY I,2024-12-09
 VNRX,STILL TIMOTHY I,2025-10-14
-VNT,Boyland Gloria R.,2022-11-07
 VOCO,Silverman Scott J,2024-02-26
 VOXX,Adamovich John Jr,2024-05-17
 VOXX,Adamovich John Jr,2024-05-22
@@ -38024,7 +37945,6 @@ WMPN,Molden Christopher Matthew,2024-01-22
 WMPN,Molden Christopher Matthew,2024-01-23
 WMPN,Stephon Kenneth John,2023-09-05
 WMT,Moritz Robert Edward Jr.,2024-11-27
-WNC,Boss John G.,2022-10-27
 WNC,Boss John G.,2023-01-26
 WNC,Boss John G.,2023-04-27
 WNC,Boss John G.,2023-07-27
@@ -39007,17 +38927,21 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Allen Brad,2025-12-01
 ,Allen Brad,2026-01-01
 ,Allen Brad,2026-03-01
+,Allen Brad,2026-06-01
 ,BROWN TODD M,2023-07-01
+,BROWN TODD M,2023-10-01
 ,Baerenz Frederick,2024-01-18
 ,Baerenz Frederick,2024-04-01
 ,Baerenz Frederick,2024-07-18
 ,Baker James C,2024-04-15
+,Baker Robert Nathan,2024-02-01
 ,Baker Robert Nathan,2024-04-01
 ,Baker Robert Nathan,2024-10-01
 ,Bavin Tom,2026-07-24
 ,Buffington Mark,2025-07-23
 ,Buffington Mark,2025-10-15
 ,Buffington Mark,2026-01-14
+,Buffington Mark,2026-04-17
 ,Buffington Mark,2026-07-15
 ,CALAMOS JOHN P SR,2023-06-07
 ,CALAMOS JOHN P SR,2024-07-10
@@ -39033,8 +38957,11 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Cochran John,2026-07-24
 ,Collins Robert Martin,2024-08-01
 ,Collins Robert Martin,2026-03-01
+,Cundick Bruce,2026-04-01
 ,DIEHL BOWEN S,2026-07-24
 ,DONDERO JAMES D,2023-07-31
+,Davis Robert John,2024-01-01
+,Dennis Richard Scott,2024-01-01
 ,Dona Salvatore,2025-05-01
 ,Doug Goodwillie,2024-04-15
 ,Dzieszuta Katarzyna,2026-07-17
@@ -39046,11 +38973,16 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Earl John,2026-01-01
 ,Earl John,2026-02-01
 ,Earl John,2026-03-01
+,Earl John,2026-04-01
+,Earl John,2026-06-01
 ,Elmhirst Richard Jason Alexander,2024-04-25
 ,FORSYTHE GERALD R,2023-07-01
+,FORSYTHE GERALD R,2023-10-01
+,FORSYTHE GERALD R,2024-02-01
 ,Fields James Michael,2023-08-01
 ,Finnegan Charles,2025-01-06
 ,Forson James H.,2025-02-03
+,Frank Alan L,2024-02-13
 ,Frank Alan L,2024-04-15
 ,Frank Alan L,2024-09-03
 ,Frank Alan L,2024-12-02
@@ -39060,13 +38992,16 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Frank Alan L,2025-12-11
 ,Frank Alan L,2025-12-22
 ,Frank Alan L,2026-08-28
+,Galbraith Timothy S,2024-01-31
 ,Galbraith Timothy S,2025-01-02
+,Grover Shamit,2024-02-13
 ,Grover Shamit,2024-04-15
 ,Grover Shamit,2024-09-03
 ,Hale Thomas A,2024-12-31
 ,Hansen Randall Lloyd,2024-04-01
 ,Hansen Randall Lloyd,2024-06-01
 ,Hansen Randall Lloyd,2025-01-01
+,Hart Terry A,2023-09-30
 ,Hart Terry A,2024-04-15
 ,Hawkins Kyson,2025-09-08
 ,Heine Ramona,2024-05-16
@@ -39077,8 +39012,10 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Hood Lewis Randolph Jr,2026-03-01
 ,JOHNSON MARCUS P.,2024-10-21
 ,JORGENSON RONALD ERIC,2026-01-01
+,KAMERICK EILEEN A,2023-12-19
 ,Karl Frank P,2024-04-15
 ,Ken Leonard,2024-04-15
+,Kless Aaron,2024-02-13
 ,Kless Aaron,2024-04-15
 ,Kless Aaron,2024-09-03
 ,Kless Aaron,2024-12-02
@@ -39089,20 +39026,33 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,Kless Aaron,2025-12-22
 ,Kless Aaron,2026-08-28
 ,Knudsen Todd,2026-07-16
+,Kyriazis Jerry,2026-05-20
 ,Leuby William,2024-06-03
 ,Lindberg Brooks,2025-03-26
+,Lutnick Brandon,2026-01-02
+,MILLER DAVID N,2026-05-28
 ,MULE EDWARD A,2025-05-22
 ,Majewski Thomas P.,2025-04-17
 ,Mattson Michelle Ann,2026-02-01
+,Mattson Michelle Ann,2026-05-01
 ,McNair Mack,2025-12-23
 ,Nadauld Taylor,2025-05-28
+,Nagpal Ankur,2026-03-26
+,Nagpal Ankur,2026-04-01
+,Nagpal Ankur,2026-04-21
+,Nagpal Ankur,2026-04-29
+,Nagpal Ankur,2026-04-30
+,Nagpal Ankur,2026-05-07
+,Nagpal Ankur,2026-06-03
 ,Nagpal Ankur,2026-06-26
 ,Nagpal Ankur,2026-07-08
 ,Nagpal Ankur,2026-09-10
 ,Nielson Brandon R.,2026-01-01
 ,Nielson Brandon R.,2026-03-01
+,Nielson Brandon R.,2026-06-01
 ,O'Neil Michael J,2024-04-15
 ,Othman Abraham Mohammad,2026-03-23
+,Otting Joseph M,2024-02-13
 ,Otting Joseph M,2024-04-15
 ,Otting Joseph M,2024-09-03
 ,Otting Joseph M,2024-12-02
@@ -39115,20 +39065,26 @@ ZYXI,Disbrow Joshua R.,2024-07-29
 ,PECK MICHAEL D,2026-07-23
 ,Pappi George Jr,2024-08-05
 ,Pappi George Jr,2025-04-28
+,Peichel William J,2023-09-22
 ,Petitto Dana E.,2026-08-01
 ,ROBO JAMES L,2024-04-15
 ,Rabil Albert,2024-04-15
 ,Roch Lewis M III,2024-10-01
 ,Rose Charlie,2025-07-01
+,Rose Charlie,2026-04-01
 ,STOLLER LAWRENCE B,2026-03-18
 ,Sale Hillary A,2026-02-18
 ,Schardt Andrew,2024-12-02
 ,Schneider Mary Lee,2025-12-23
 ,Schnurman Josh,2025-07-24
+,Schnurman Josh,2026-04-21
 ,Selassie Sengal,2023-09-26
+,Selassie Sengal,2023-11-07
+,Selassie Sengal,2024-01-02
 ,Semple Christopher James,2026-07-24
 ,Shaffer John C.,2025-04-01
 ,Shaw Daren,2025-08-01
+,Simmons John W,2026-04-02
 ,Simmons John W,2026-07-06
 ,Smith Matthew Eric,2026-07-24
 ,Sturzenegger Ron D.,2025-03-17
