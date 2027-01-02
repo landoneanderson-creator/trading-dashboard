@@ -343,7 +343,7 @@
     "exit_by":"2027-02-25",
     "rsi":39.6,
     "reasons":[
-      "Insider bought $33,433,369 (Cannon-Brookes Michael)",
+      "Insider bought $34,863,278 (Cannon-Brookes Michael)",
       "CEO\/CFO\/President among the buyers",
       "Pullback in uptrend, RSI 40",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
@@ -363,42 +363,6 @@
     "rsi":60.6,
     "reasons":[
       "2 insiders bought $5,197,000 in the last 30 days",
-      "CEO\/CFO\/President among the buyers",
-      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
-    ]
-  },
-  {
-    "ticker":"XRN",
-    "grade":"B",
-    "score":55,
-    "setup":"insider_cluster",
-    "as_of":"2026-12-31",
-    "entry":37.03,
-    "stop":33.59,
-    "target":43.92,
-    "hold_days":5,
-    "exit_by":"2027-01-07",
-    "rsi":59.5,
-    "reasons":[
-      "4 insiders bought $1,645,672 in the last 30 days",
-      "CEO\/CFO\/President among the buyers",
-      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
-    ]
-  },
-  {
-    "ticker":"GPRE",
-    "grade":"B",
-    "score":55,
-    "setup":"insider_cluster",
-    "as_of":"2026-12-31",
-    "entry":12.78,
-    "stop":11.55,
-    "target":15.24,
-    "hold_days":5,
-    "exit_by":"2027-01-07",
-    "rsi":54.6,
-    "reasons":[
-      "5 insiders bought $437,537 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
@@ -457,6 +421,42 @@
       "2 insiders bought $351,976 in the last 30 days",
       "CEO\/CFO\/President among the buyers",
       "Bought outside their usual yearly pattern (opportunistic insider)",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"DEI",
+    "grade":"B",
+    "score":50,
+    "setup":"insider_cluster",
+    "as_of":"2026-12-31",
+    "entry":9.41,
+    "stop":8.64,
+    "target":10.95,
+    "hold_days":5,
+    "exit_by":"2027-01-07",
+    "rsi":45.1,
+    "reasons":[
+      "2 insiders bought $1,999,470 in the last 30 days",
+      "CEO\/CFO\/President among the buyers",
+      "Market is below its 200-day average: breakouts are paused, consider a smaller size"
+    ]
+  },
+  {
+    "ticker":"XZO",
+    "grade":"B",
+    "score":50,
+    "setup":"insider_cluster",
+    "as_of":"2026-12-31",
+    "entry":13.2,
+    "stop":11.77,
+    "target":16.06,
+    "hold_days":5,
+    "exit_by":"2027-01-07",
+    "rsi":32.2,
+    "reasons":[
+      "3 insiders bought $453,747 in the last 30 days",
+      "CEO\/CFO\/President among the buyers",
       "Market is below its 200-day average: breakouts are paused, consider a smaller size"
     ]
   }
